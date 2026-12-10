@@ -13,12 +13,17 @@ The goal is to build an interpreter capable of scanning, parsing, and executing 
 - Git and GitHub
 
 ## Progress
-- [x] Project setup
-- [x] Scanner and tokenization
-- [ ] Abstract Syntax Tree (AST) generation
-- [ ] Expression parsing
-- [ ] Statement parsing
-- [ ] Interpreter implementation
+- [X] Project setup
+- [X] Scanner and tokenization
+- [X] Abstract Syntax Tree (AST) generation
+- [X] Expression parsing
+- [X] Statement parsing
+- [X] Interpreter implementation
+- [ ] Statement execution
+- [ ] Variable declarations and assignments
+- [ ] Control flow and logical operators
+- [ ] Functions and return statements
+- [ ] Classes and inheritance
 
 ## Learning Resource
 [Crafting Interpreters – Robert Nystrom](https://craftinginterpreters.com/)
